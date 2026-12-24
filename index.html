@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Devopriya & Amartya – Wedding Invitation</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Devopriya &amp; Amartya – Wedding Invitation">
+<meta property="og:description" content="Thursday, 28 January 2027. Tap to open your invitation.">
+<meta name="format-detection" content="telephone=no,date=no,address=no">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+Bengali:wght@500&family=Jost:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap">
+<style>
+:root{--ivory:#fbf5ea;--blush:#f6d9d9;--wine:#6e1f2f;--wine2:#4a1320;--gold:#c9a45c;--gold2:#e8d09a;--ink:#3a1a22;box-sizing:border-box;color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-snap-type:y proximity;scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font-family:Jost,system-ui,sans-serif;background:var(--ivory);color:var(--ink);background-color:#fbf5ea}
+h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif;font-weight:500;margin:0}
+section{isolation:isolate;min-height:100vh;min-height:100svh;scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:44px 20px 52px;text-align:center;position:relative;overflow:hidden}
+.gold{color:var(--gold)}
+.frame{border:1.5px solid var(--gold);outline:1px solid var(--gold2);outline-offset:6px;border-radius:4px}
+.ganesh{font-family:'Noto Serif Bengali','Playfair Display',serif;color:var(--gold);font-size:15px;letter-spacing:.08em;margin-bottom:14px}
+.small{font-size:14px;line-height:1.7;max-width:30ch}
+#petals{position:fixed;top:0;right:0;bottom:0;left:0;pointer-events:none;z-index:50;overflow:hidden}
+#petals i{position:absolute;top:-30px;width:12px;height:16px;background:#e58fa0;border-radius:80% 0 80% 0;opacity:.85;animation:fall linear forwards}
+@keyframes fall{to{transform:translate3d(var(--dx),110vh,0) rotate(540deg)}}
+/* 1 book */
+#p1{background:radial-gradient(circle at 50% 40%,#fff0f0,var(--blush));}
+.rose{position:absolute;color:#c9526b;opacity:.9;filter:drop-shadow(0 4px 4px #6e1f2f55)}
+.scene{-webkit-perspective:1100px;perspective:1100px;margin:20px 0}
+.book{width:230px;height:310px;position:relative;-webkit-transform-style:preserve-3d;transform-style:preserve-3d;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform 1.2s ease;cursor:pointer;border:0;background:none;padding:0}
+.cover{position:absolute;top:0;right:0;bottom:0;left:0;background:linear-gradient(135deg,#7d2437,var(--wine) 55%,var(--wine2));border-radius:4px 12px 12px 4px;transform-origin:left center;transition:transform 1.4s cubic-bezier(.6,.1,.2,1);-webkit-backface-visibility:hidden;backface-visibility:hidden;transform:translateZ(2px);box-shadow:6px 10px 24px #4a132066;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--gold2)}
+.cover .frame{padding:34px 18px;margin:0 16px}
+.cover b{font:400 38px/1.1 'Allura',cursive;display:block;margin-top:8px}
+.pages{position:absolute;top:4px;right:2px;bottom:4px;left:0;background:repeating-linear-gradient(90deg,#fff7ea,#fff7ea 3px,#efe2cb 4px);border-radius:2px 10px 10px 2px;box-shadow:4px 8px 18px #4a132044}
+.inpg{position:absolute;top:14px;right:12px;bottom:14px;left:10px;border:1px solid var(--gold);outline:1px solid var(--gold2);outline-offset:3px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--ink);padding:8px}
+.inpg .nm{font:400 36px/1.05 'Allura',cursive;color:var(--wine);margin:6px 0}
+.inpg .dt{font-size:12px;line-height:1.6;letter-spacing:.03em}
+.book.open .cover{transform:translateZ(2px) rotateY(-155deg)}
+.book.open{transform:translateX(30px) rotateX(8deg)}
+.hint{font-size:13px;letter-spacing:.06em;color:var(--wine);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.35}}
+/* 2 invite */
+#p2{background:linear-gradient(var(--ivory),#fdeeee)}
+.names{font-family:'Allura','Great Vibes',cursive;font-weight:400;font-size:clamp(46px,14vw,64px);line-height:1.15;color:var(--wine);min-height:1.15em}
+.amp{font:400 50px 'Allura',cursive;color:var(--gold);margin:4px 0}
+.cur::after{content:'|';color:var(--gold);animation:pulse .8s infinite}
+#p2 .small{margin:6px auto}
+/* 3 save the date */
+#p3{background:var(--blush)}
+.scroll{width:min(300px,86vw);background:linear-gradient(var(--ivory),#f3e6cc);border:2px solid var(--gold);border-radius:6px;overflow:hidden;max-height:74px;transition:max-height 1.2s ease;box-shadow:0 8px 20px #6e1f2f33}
+.scroll.open{max-height:430px}
+.scroll .in{padding:22px 16px;opacity:0;transition:opacity .8s .6s}
+.scroll.open .in{opacity:1}
+.rod{height:14px;width:min(320px,90vw);border-radius:8px;background:linear-gradient(var(--gold2),var(--gold),#a37f3a)}
+#tassel{touch-action:none;cursor:grab;user-select:none;display:flex;flex-direction:column;align-items:center;margin-top:-2px;transition:transform .3s}
+#tassel .cord{width:3px;height:40px;background:var(--gold)}
+#tassel .tuft{width:26px;height:46px;background:linear-gradient(var(--gold2),var(--gold));border-radius:6px 6px 14px 14px}
+.finger{font-size:28px;animation:tug 1.4s infinite}
+@keyframes tug{50%{transform:translateY(14px)}}
+.date{font-size:30px;color:var(--wine)}
+.cd{display:flex;gap:8px;justify-content:center;margin:14px 0}
+.cd div{width:56px;padding:8px 0;border:1px solid var(--gold);border-radius:6px;background:#fff9}
+.cd b{display:block;font:700 22px 'Playfair Display',serif;color:var(--wine)}
+.cd span{font-size:10px}
+.btn{touch-action:manipulation;display:inline-block;background:var(--wine);color:var(--gold2);border:1px solid var(--gold);padding:11px 22px;border-radius:30px;font:500 13px Jost,sans-serif;text-decoration:none;cursor:pointer;margin:6px 4px}
+.btn.alt{background:transparent;color:var(--wine);border-color:var(--wine)}
+/* 4 functions */
+#p4{padding-inline:0}
+.track{justify-content:center;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;padding:24px 11vw 30px;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.card{flex:0 0 78vw;max-width:300px;scroll-snap-align:center;background:var(--ivory);padding:26px 18px;border-radius:14px;border:1.5px solid var(--gold);box-shadow:0 10px 24px #6e1f2f33;text-align:center}
+.card .ic{color:var(--wine);font-size:54px;height:90px;display:grid;place-items:center;border-radius:50%;width:90px;margin:0 auto 10px}
+.card h3{font-family:'Great Vibes',cursive;font-weight:400;font-size:36px;color:var(--wine)}
+.card p{margin:6px 0;font-size:13px;line-height:1.6}
+.sw{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;margin-right:5px;border:1px solid #0003}
+/* 5 story */
+#p5{background:var(--ivory)}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 100%;scroll-snap-align:center;margin:0;padding:0 28px}
+.ph{aspect-ratio:4/5;max-height:52vh;margin:0 auto;border-radius:120px 120px 8px 8px;border:2px solid var(--gold);display:grid;place-items:center;font-size:12px;color:#fff;background:linear-gradient(160deg,var(--c1),var(--c2))}
+figcaption{margin-top:14px;font:italic 500 18px 'Playfair Display',serif;color:var(--wine)}
+.dots{display:flex;gap:8px;margin-top:14px}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--gold2);transition:.3s}
+.dots i.on{background:var(--wine);transform:scale(1.4)}
+/* 6 reception */
+#p6{background:radial-gradient(circle at 50% 30%,#8a2a3d,var(--wine2));color:var(--gold2)}
+#p6 h2{font-size:40px;color:var(--gold2);margin:10px 0}
+#p6 .sp{position:absolute;color:var(--gold2);animation:tw 2.4s infinite;font-size:14px}
+@keyframes tw{50%{opacity:.1;transform:scale(.5)}}
+/* 7 location */
+#p7{background:var(--blush)}
+.loc{background:var(--ivory);padding:22px 18px;width:min(340px,90vw)}
+.map{display:block;margin:14px 0}
+/* 8 close */
+#p8{background:linear-gradient(var(--ivory),var(--blush))}
+#p8 h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:44px;color:var(--wine);max-width:12ch;line-height:1.15;margin:10px 0 16px}
+.song{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:10px;z-index:55;background:var(--wine);color:var(--gold2);border:1px solid var(--gold);padding:7px 14px;border-radius:20px;font:500 12px Jost,sans-serif;text-decoration:none;cursor:pointer}
+section::before,section::after{content:"";position:absolute;z-index:-1;width:96px;height:170px;background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 180'><path d='M50 4C92 30 98 110 52 176C6 110 8 30 50 4Z' fill='%234f8f3a'/><path d='M50 4C72 40 76 100 52 176C30 100 34 40 50 4Z' fill='%236fae4f' opacity='.55'/><path d='M50 8V176' stroke='%232f6b2a' stroke-width='3'/><path d='M50 30L22 46M50 30L78 46M50 56L16 76M50 56L84 76M50 84L14 108M50 84L86 108M50 114L20 140M50 114L80 140' stroke='%232f6b2a' stroke-width='1.6' opacity='.6' fill='none'/></svg>") no-repeat center/contain;opacity:.5;pointer-events:none}
+section::before{left:-34px;top:30%;transform:rotate(-22deg)}
+section::after{right:-34px;top:30%;transform:rotate(22deg) scaleX(-1)}
+.lights{position:absolute;top:34px;left:0;right:0;height:34px;display:flex;justify-content:space-between;padding:0 8px;pointer-events:none}
+.lights i{width:7px;height:7px;border-radius:50%;background:#ffe9a8;box-shadow:0 0 8px 3px #ffd36a,0 0 18px 6px #ffd36a66;animation:twk 2.2s infinite ease-in-out;margin-top:4px}
+.lights i:nth-child(odd){margin-top:14px;animation-delay:.6s}
+.lights i:nth-child(3n){background:#ffc9d6;box-shadow:0 0 8px 3px #ff9fb8,0 0 18px 6px #ff9fb866;animation-delay:1.2s}
+@keyframes twk{50%{opacity:.35;transform:scale(.8)}}
+.garland{position:absolute;top:0;left:0;right:0;height:36px;display:flex;justify-content:space-around;align-items:flex-start;pointer-events:none}
+.garland::before{content:"";position:absolute;top:10px;left:0;right:0;border-top:2px solid var(--gold);opacity:.7}
+.garland svg{width:24px;height:24px;margin-top:2px;position:relative}
+.garland svg:nth-child(even){margin-top:10px}
+.deco{position:absolute;pointer-events:none;opacity:.9}
+.drop{position:absolute;top:30px;width:2px;background:var(--gold);opacity:.8;pointer-events:none}
+.orn{display:flex;gap:12px;justify-content:center;margin-top:12px;color:#c9526b}
+.up{position:absolute;bottom:14px;left:0;right:0;font-size:12px;letter-spacing:.04em;color:var(--wine);animation:pulse 1.8s infinite}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--wine);color:var(--gold2);padding:10px 18px;border-radius:20px;font-size:13px;opacity:0;transition:.3s;z-index:60}
+.toast.on{opacity:1}
+#inapp{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:70;display:none;align-items:center;justify-content:center;gap:10px;background:var(--wine2);color:var(--gold2);border:1px solid var(--gold);border-radius:14px;padding:10px 12px;font-size:13px;max-width:460px;margin:0 auto}
+#inapp a{color:var(--wine2);background:var(--gold2);padding:8px 14px;border-radius:20px;text-decoration:none;white-space:nowrap}
+#inapp button{background:none;border:0;color:var(--gold2);font-size:20px;padding:4px 8px}
+@media (max-height:740px){.str{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+@media(min-width:700px){body{max-width:480px;margin:0 auto;box-shadow:0 0 50px #6e1f2f33}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="lotus" viewBox="0 0 64 64"><g fill="currentColor"><path d="M32 8C24 20 24 36 32 50C40 36 40 20 32 8Z"/><path d="M30 50C16 46 8 34 8 22C20 24 28 34 30 50Z" opacity=".85"/><path d="M34 50C48 46 56 34 56 22C44 24 36 34 34 50Z" opacity=".85"/><path d="M26 54C14 54 4 46 2 36C14 36 22 42 26 54Z" opacity=".7"/><path d="M38 54C50 54 60 46 62 36C50 36 42 42 38 54Z" opacity=".7"/></g><path d="M18 59h28" stroke="#c9a45c" stroke-width="3" stroke-linecap="round"/></symbol>
+<symbol id="kalash" viewBox="0 0 64 64"><g fill="currentColor"><path d="M32 3c-4 6-4 10 0 14c4-4 4-8 0-14z"/><path d="M18 22c5-3 10-3 14 2c4-5 9-5 14-2c-4 7-9 9-14 9s-10-2-14-9z" opacity=".85"/><path d="M22 31h20c0 5 7 9 7 17c0 8-7 14-17 14s-17-6-17-14c0-8 7-12 7-17z"/></g><path d="M19 41h26M17 49h30" stroke="#6e1f2f" stroke-width="2" opacity=".45"/></symbol>
+<symbol id="mandap" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M10 58V24M54 58V24M6 24h52M12 24c4-10 12-14 20-14s16 4 20 14M10 58h44"/></g><path d="M32 54c-7-4-8-10-3-16c1 4 3 5 5 5c-1-3 0-6 3-9c3 7 6 9 3 14c-1 3-4 5-8 6z" fill="#d1531f"/></symbol>
+<symbol id="marigold" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="#f2a516"/><circle cx="20" cy="20" r="18" fill="none" stroke="#fff3c4" stroke-width="2" stroke-dasharray="3 3" opacity=".6"/><circle cx="20" cy="20" r="13" fill="#e8890c"/><circle cx="20" cy="20" r="8" fill="#f6b73a"/><circle cx="20" cy="20" r="3.5" fill="#b85c0a"/></symbol>
+<symbol id="diya" viewBox="0 0 64 64"><path d="M32 4c-6 8-6 12 0 17c6-5 6-9 0-17z" fill="#f2a516"/><path d="M6 28h52c0 14-10 24-26 24S6 42 6 28z" fill="currentColor"/><path d="M14 56h36" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></symbol>
+<symbol id="paisley" viewBox="0 0 64 64"><path d="M34 6C14 8 6 28 14 44c6 12 22 16 30 8c8-8 4-20-6-22c-8-1-12 6-8 11c3 3 8 1 8-2" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></symbol>
+<symbol id="rose" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="#e5546f"/><path d="M20 4c9 0 16 7 16 16s-7 16-16 16S4 29 4 20" fill="none" stroke="#b92f4d" stroke-width="2"/><circle cx="20" cy="20" r="12" fill="#ef7088"/><path d="M12 20c0-6 5-9 9-8s7 5 5 10-8 6-11 3" fill="none" stroke="#b92f4d" stroke-width="1.8"/><circle cx="20" cy="20" r="6" fill="#d63a5c"/><path d="M16 20c0-3 3-5 5-4s3 3 1 5" fill="none" stroke="#a02544" stroke-width="1.5"/></symbol>
+<symbol id="jasmine" viewBox="0 0 40 40"><g fill="#fff" stroke="#e3dcc4" stroke-width=".8"><ellipse cx="20" cy="10" rx="5" ry="9"/><ellipse cx="20" cy="10" rx="5" ry="9" transform="rotate(72 20 20)"/><ellipse cx="20" cy="10" rx="5" ry="9" transform="rotate(144 20 20)"/><ellipse cx="20" cy="10" rx="5" ry="9" transform="rotate(216 20 20)"/><ellipse cx="20" cy="10" rx="5" ry="9" transform="rotate(288 20 20)"/></g><circle cx="20" cy="20" r="3" fill="#f2c14e"/></symbol>
+<symbol id="rings" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="4"><circle cx="24" cy="38" r="14"/><circle cx="40" cy="38" r="14"/></g><path d="M32 4l6 7-6 7-6-7z" fill="#c9a45c"/></symbol>
+</defs></svg>
+<div id="inapp"><span>For the best experience</span><a id="openext" href="#">Open in browser</a><button id="inx" aria-label="Close">×</button></div>
+<div id="petals" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status"></div>
+<button class="song" id="song" aria-label="Play or pause music">♪ Music</button>
+<audio id="bgm" loop preload="metadata" src="music.mp3" playsinline></audio>
+
+<section id="p1">
+  <div class="garland" aria-hidden="true"><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg></div>
+  <svg class="rose" width="58" height="58" style="top:6%;left:6%"><use href="#lotus"/></svg><svg class="rose" width="44" height="44" style="top:10%;right:8%;color:#d98a9a"><use href="#lotus"/></svg>
+  <svg class="rose" width="44" height="44" style="bottom:8%;left:10%;color:#d98a9a"><use href="#lotus"/></svg><svg class="rose" width="58" height="58" style="bottom:6%;right:6%"><use href="#lotus"/></svg>
+  <div class="ganesh">॥ শ্রী শ্রী গণেশায় নমঃ ॥</div>
+  <div class="scene"><div class="book" role="button" tabindex="0" id="book" aria-label="Tap the book to open the invitation">
+    <div class="pages"><div class="inpg"><div class="ganesh" style="font-size:12px;margin:0 0 6px">॥ শ্রী শ্রী গণেশায় নমঃ ॥</div><svg width="34" height="34" style="color:#c9526b"><use href="#lotus"/></svg><div class="nm">Devopriya<br>&amp;<br>Amartya</div><div class="dt">Wedding Invitation<br><b>28 January 2027</b><br>Thursday</div></div></div>
+    <div class="cover"><div class="frame"><svg width="46" height="46" style="color:var(--gold)"><use href="#kalash"/></svg><b>Devopriya<br>&amp;<br>Amartya</b></div></div>
+  </div></div>
+  <div class="hint">Tap the Book to Open</div>
+</section>
+
+<section id="p2">
+  <div class="garland" aria-hidden="true"><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg></div>
+  
+  <svg class="deco" width="38" height="38" style="bottom:12px;left:14px;color:#c9a45c"><use href="#diya"/></svg><svg class="deco" width="38" height="38" style="bottom:12px;right:14px;color:#c9a45c"><use href="#diya"/></svg>
+  <div class="ganesh">॥ শ্রী শ্রী গণেশায় নমঃ ॥</div>
+  <div class="small"><b>Mrs. Shrabani Roy</b> and family<br>cordially invite you to the wedding of</div>
+  <div class="frame" style="padding:22px 16px;margin-top:12px;width:min(320px,88vw)">
+    <h1 class="names" id="n1" data-t="Devopriya Roy">Devopriya Roy</h1>
+    <div class="small" style="margin:4px auto">Daughter of Late Mr. Soumen Roy<br>&amp; Mrs. Shrabani Roy</div>
+    <div class="amp">&amp;</div>
+    <h1 class="names" id="n2" data-t="Amartya Lahiri">Amartya Lahiri</h1>
+    <div class="small" style="margin:4px auto">Son of Mr. Ashoke Kumar Lahiri<br>&amp; Mrs. Keya Lahiri</div>
+    <p class="small" style="margin:14px auto 0">Your presence and blessings will make the occasion complete.</p>
+  </div>
+  <div class="up">↑ Swipe up to continue</div>
+</section>
+
+<section id="p3">
+  <div class="garland" aria-hidden="true"><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg></div>
+  
+  <svg class="deco" width="38" height="38" style="bottom:12px;left:14px;color:#c9a45c"><use href="#diya"/></svg><svg class="deco" width="38" height="38" style="bottom:12px;right:14px;color:#c9a45c"><use href="#diya"/></svg>
+  <div class="ganesh">॥ Save the Date ॥</div>
+  <div class="rod"></div>
+  <div class="scroll" id="scroll"><div class="in">
+    <div class="small" style="margin:auto">Thursday</div>
+    <div class="serif date">28 January 2027</div>
+    <div class="small" style="margin:6px auto">Wedding Ceremony</div>
+    <div class="cd" id="cd"><div><b>0</b><span>Days</span></div><div><b>0</b><span>Hours</span></div><div><b>0</b><span>Mins</span></div><div><b>0</b><span>Secs</span></div></div>
+    <a class="btn" id="cal" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Devopriya+%26+Amartya+Wedding&dates=20270128/20270129&location=Calcutta+Queen+Banquet%2C+168+BT+Road%2C+Agarpara%2C+Kolkata">Add to Calendar</a>
+  </div></div>
+  <div id="tassel" role="button" tabindex="0" aria-label="Pull the tassel to open the scroll"><div class="cord"></div><div class="tuft"></div></div>
+  <div class="finger" id="finger" aria-hidden="true"><svg width="26" height="30" viewBox="0 0 26 30" fill="none" stroke="#6e1f2f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3v18M5 14l8 9 8-9"/></svg></div>
+  <div class="small" id="pullhint">Pull the tassel</div>
+  <div class="up" id="up3" style="display:none">↑ Swipe up to continue</div>
+</section>
+
+<section id="p4">
+  <div class="garland" aria-hidden="true"><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg></div>
+  <svg class="deco" width="38" height="38" style="bottom:12px;left:14px;color:#c9a45c"><use href="#diya"/></svg><svg class="deco" width="38" height="38" style="bottom:12px;right:14px;color:#c9a45c"><use href="#diya"/></svg>
+  <h2 style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:23px;line-height:1.35;color:var(--wine);max-width:28ch">With joyful hearts<br>and endless love</h2>
+  <div class="small">Join us for the ceremony</div>
+  <div class="track" id="track"></div>
+  <div class="up">↑ Swipe up for the venue</div>
+</section>
+
+<section id="p7">
+  <div class="garland" aria-hidden="true"><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg></div>
+  <svg class="deco" width="40" height="40" style="bottom:10px;left:12px;color:#c9526b"><use href="#kalash"/></svg><svg class="deco" width="40" height="40" style="bottom:10px;right:12px;color:#c9526b"><use href="#kalash"/></svg>
+  <div class="loc frame">
+    <h2 style="font-family:'Cormorant Garamond',serif;font-weight:600;font-size:34px;color:var(--wine)">Calcutta Queen Banquet</h2>
+    <p class="small" style="margin:8px auto" id="addr">168, BT Road, Beside Alapan, Near Tetultala, Agarpara, Kolkata, West Bengal 700109</p>
+    <a class="map" href="https://maps.app.goo.gl/CRdpYKsYg2tFPutE6" target="_blank" rel="noopener" aria-label="Open the venue in Google Maps">
+      <svg viewBox="0 0 300 170" width="100%"><rect width="300" height="170" rx="10" fill="#f3e6cc" stroke="#c9a45c"/><path d="M0 120L300 60M90 0L130 170M200 0L180 170" stroke="#fff" stroke-width="9" fill="none"/><path d="M0 40Q120 90 300 110" stroke="#9cc3d5" stroke-width="12" fill="none" opacity=".7"/><path d="M150 40c-14 0-24 10-24 24 0 18 24 42 24 42s24-24 24-42c0-14-10-24-24-24z" fill="#6e1f2f"/><circle cx="150" cy="64" r="8" fill="#e8d09a"/></svg>
+    </a>
+    <a class="btn" href="https://maps.app.goo.gl/CRdpYKsYg2tFPutE6" target="_blank" rel="noopener">Get Directions</a>
+    <button class="btn alt" id="copy">Copy Address</button>
+  </div>
+  <div class="up">↑ Swipe up to finish</div>
+</section>
+
+<section id="p8">
+  <div class="garland" aria-hidden="true"><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg><svg><use href="#marigold"/></svg></div>
+  
+  <svg class="deco" width="38" height="38" style="bottom:12px;left:14px;color:#c9a45c"><use href="#diya"/></svg><svg class="deco" width="38" height="38" style="bottom:12px;right:14px;color:#c9a45c"><use href="#diya"/></svg>
+  <div class="ganesh">॥ শ্রী শ্রী গণেশায় নমঃ ॥</div>
+  <div style="display:flex;gap:14px;align-items:center;justify-content:center;color:#c9526b"><svg width="44" height="44"><use href="#lotus"/></svg><svg width="56" height="56" style="color:#c9a45c"><use href="#rings"/></svg><svg width="44" height="44"><use href="#lotus"/></svg></div>
+  <h2>We can’t wait to celebrate with you!</h2>
+  <p class="serif" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:21px;line-height:1.5;max-width:26ch;margin:0 auto 18px;color:var(--ink)">With the blessings of the Almighty and the love of family and friends, Devopriya and Amartya begin their journey together. Your presence and good wishes will make our joy complete.</p>
+  <div class="small">With love,<br>Mrs. Shrabani Roy and family</div>
+</section>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)};
+function toast(t){var e=$('#toast');e.textContent=t;e.classList.add('on');setTimeout(function(){e.classList.remove('on')},1800)}
+function petals(n){var w=$('#petals');for(var i=0;i<n;i++){var p=document.createElement('i');p.style.left=Math.random()*100+'%';p.style.setProperty('--dx',(Math.random()*120-60)+'px');p.style.animationDuration=(4+Math.random()*4)+'s';p.style.animationDelay=Math.random()*2+'s';w.appendChild(p);setTimeout(function(x){x.remove()},10500,p)}}
+/* book */
+var book=$('#book'),opened=false;
+var bgm=$('#bgm'),sb=$('#song'),on=false,busy=false,fade,hiddenPause=false;
+function label(){sb.textContent=on?'\u266a Pause':'\u266a Play'}
+function canFade(){bgm.volume=.3;return Math.abs(bgm.volume-.3)<.01}
+function startMusic(){if(on||busy)return;busy=true;clearInterval(fade);var f=canFade();if(f)bgm.volume=0;var p=bgm.play();
+function ok(){busy=false;on=true;label();if(f){var v=0;fade=setInterval(function(){v=Math.min(.5,v+.04);bgm.volume=v;if(v>=.5)clearInterval(fade)},120)}}
+function no(){busy=false;on=false;label()}
+if(p&&p.then)p.then(ok,no);else ok()}
+function stopMusic(){on=false;clearInterval(fade);bgm.pause();label()}
+sb.addEventListener('click',function(){if(on)stopMusic();else startMusic()});
+document.addEventListener('visibilitychange',function(){if(document.hidden){if(on){hiddenPause=true;stopMusic()}}else if(hiddenPause){hiddenPause=false;startMusic()}});
+function openBook(){if(opened)return;opened=true;startMusic();book.classList.add('open');petals(16);setTimeout(function(){$('#p2').scrollIntoView({behavior:'smooth'})},1700)}
+book.addEventListener('click',openBook);
+book.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openBook()}});
+/* typing names when page 2 appears */
+var typed=false;
+function type(el,cb){var t=el.dataset.t,i=0;el.classList.add('cur');(function s(){el.textContent=t.slice(0,++i);if(i<t.length)setTimeout(s,90);else{el.classList.remove('cur');cb&&cb()}})()}
+if('IntersectionObserver' in window){$('#n1').textContent='';$('#n2').textContent='';new IntersectionObserver(function(e){if(e[0].isIntersecting&&!typed){typed=true;type($('#n1'),function(){type($('#n2'))})}},{threshold:.3}).observe($('#p2'))}
+/* tassel */
+var sc=$('#scroll'),ta=$('#tassel'),y0=null,dy=0,done=false;
+function openScroll(){if(done)return;done=true;sc.classList.add('open');$('#finger').style.display='none';$('#pullhint').style.display='none';$('#up3').style.display='block';ta.style.transform='translateY(0)';petals(22)}
+function release(open){ta.style.transition='';ta.style.transform='';y0=null;dy=0;if(open)openScroll()}
+ta.addEventListener('pointerdown',function(e){y0=e.clientY;dy=0;try{ta.setPointerCapture(e.pointerId)}catch(x){}ta.style.transition='none'});
+ta.addEventListener('pointermove',function(e){if(y0===null)return;dy=Math.max(0,Math.min(50,e.clientY-y0));ta.style.transform='translateY('+dy+'px)'});
+ta.addEventListener('pointerup',function(){if(y0!==null)release(true)});
+ta.addEventListener('pointercancel',function(){release(dy>15)});
+ta.addEventListener('click',openScroll);sc.addEventListener('click',openScroll);
+ta.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openScroll()}});
+/* countdown */
+var target=new Date('2027-01-28T00:00:00+05:30').getTime();
+function tick(){var d=Math.max(0,target-Date.now()),v=[Math.floor(d/864e5),Math.floor(d/36e5)%24,Math.floor(d/6e4)%60,Math.floor(d/1e3)%60],b=document.querySelectorAll('#cd b');for(var i=0;i<4;i++)b[i].textContent=v[i]}
+tick();setInterval(tick,1000);
+/* functions */
+var fn=[['Wedding Ceremony','<svg width="64" height="64"><use href="#mandap"/></svg>','#ffd9b0','Thursday, 28 January 2027','','Calcutta Queen Banquet','','',''] ];
+$('#track').innerHTML=fn.map(function(f){return '<article class="card"><div class="ic" style="background:'+f[2]+'">'+f[1]+'</div><h3>'+f[0]+'</h3><p><b>'+f[3]+'</b></p><p>'+f[5]+'</p><div class="orn"><svg width="26" height="26"><use href="#lotus"/></svg><svg width="26" height="26" style="color:#c9a45c"><use href="#rings"/></svg><svg width="26" height="26"><use href="#kalash"/></svg></div></article>'}).join('');
+document.querySelectorAll('section').forEach(function(s){s.insertAdjacentHTML('beforeend','<div class="lights" aria-hidden="true">'+'<i></i>'.repeat(14)+'</div>')});
+/* extra decor */
+document.querySelectorAll('section:not(#p1)').forEach(function(s){
+var h='',xs=[],ls=[];
+xs.forEach(function(x,i){h+='<i class="drop" style="left:'+x+'%;height:'+ls[i]+'px"></i><svg class="deco" width="18" height="18" style="top:'+(30+ls[i])+'px;left:calc('+x+'% - 9px)"><use href="#marigold"/></svg>'});
+[['left',8,150],['left',36,96],['right',8,150],['right',36,96]].forEach(function(c){
+h+='<i class="drop str" style="'+c[0]+':'+(c[1]+9)+'px;height:'+c[2]+'px"></i>';
+var t=['rose','jasmine','marigold','jasmine','rose','jasmine'];
+for(var k=0;k<Math.floor(c[2]/24);k++){var z=k%2?18:24;h+='<svg class="deco str" width="'+z+'" height="'+z+'" style="top:'+(36+k*24)+'px;'+c[0]+':'+(c[1]+9-z/2)+'px"><use href="#'+t[k%6]+'"/></svg>'}
+});
+h+='<svg class="deco" width="26" height="26" style="bottom:14px;left:58px;color:#c9a45c"><use href="#diya"/></svg><svg class="deco" width="26" height="26" style="bottom:14px;right:58px;color:#c9a45c"><use href="#diya"/></svg>';
+h+='<svg class="deco" width="22" height="22" style="bottom:56px;left:18px"><use href="#marigold"/></svg><svg class="deco" width="16" height="16" style="bottom:62px;left:46px"><use href="#marigold"/></svg><svg class="deco" width="22" height="22" style="bottom:56px;right:18px"><use href="#marigold"/></svg><svg class="deco" width="16" height="16" style="bottom:62px;right:46px"><use href="#marigold"/></svg>';
+s.insertAdjacentHTML('beforeend',h)});
+/* copy */
+function oldCopy(t){var x=document.createElement('textarea');x.value=t;x.setAttribute('readonly','');x.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';document.body.appendChild(x);x.focus({preventScroll:true});x.setSelectionRange(0,t.length);var ok=false;try{ok=document.execCommand('copy')}catch(e){}x.remove();toast(ok?'Address copied':'Press and hold the address to copy')}
+$('#copy').addEventListener('click',function(){var t=$('#addr').textContent;if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){toast('Address copied')},function(){oldCopy(t)});else oldCopy(t)});
+var ua=navigator.userAgent,ios=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),android=/Android/.test(ua);
+if(ios){var c=$('#cal');c.href='wedding.ics';c.removeAttribute('target')}
+/* in-app browsers (WhatsApp, Instagram, Facebook) */
+if(/WhatsApp|Instagram|FBAN|FBAV|Line\/|; wv\)/.test(ua)&&location.protocol==='https:'){
+var bare=location.host+location.pathname,ext=android?'intent://'+bare+'#Intent;scheme=https;action=android.intent.action.VIEW;end':'x-safari-https://'+bare;
+$('#openext').href=ext;$('#inapp').style.display='flex';
+$('#inx').addEventListener('click',function(){$('#inapp').style.display='none'});
+if(android){try{if(!sessionStorage.getItem('ext')){sessionStorage.setItem('ext','1');location.href=ext}}catch(e){}}}
+})();
+</script>
+</body>
+</html>
